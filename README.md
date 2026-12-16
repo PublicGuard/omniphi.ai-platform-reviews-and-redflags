@@ -69,9 +69,9 @@ The complete, unaltered text of the consumer review that was flagged and removed
 * **The Finding:** Software architecture trace reveals OmniPhi has no independent, proprietary quantitative infrastructure.
 * **The Reality:** The platform acts as a UI layer or "wrapper" that passes natural-language prompts to third-party public systems like Alpha Vantage, FRED, and Perplexity AI. API dependency risks mean a single outage or pricing shift in these external applications will cause retail trading scripts to experience severe execution latency, exposing the user to market slippage through their connected broker APIs.
 
-### 4. The 48-Hour Stripe Subscription Billing Trap (as of 09/08/2026)
-* **The Record:** Hidden within the platform's trial onboarding fine print.
-* **The Reality:** The system offers a brief 48-hour testing window restricted by narrow token consumption caps. The moment the 48 hours pass or tokens are exhausted, the Stripe payment gateway automatically triggers a rollover into a monthly recurring SaaS subscription billing cycle.
+### 4. Introductory Trial & No-Refund Stripe Auto-Billing Terms
+- **The Record:** OmniPhi's Terms of Service (Aug 23, 2026) and Refund Policy (Sept 1, 2026) establish a 7-day introductory trial on the base AI Research tier, hard-capped at 3,000 credits (replacing earlier 48-hour trial flows).
+- **The Reality:** Unless canceled before the 7-day window ends or the 3,000-credit cap is reached, Stripe automatically converts the account into a recurring paid subscription. Once billed, OmniPhi enforces a strict no-prorated-refund policy and requires users to submit written/support cancellation requests at least 5 business days before renewal rather than offering instant self-service cancellation.
 
 ### 5. Automated "Comment-to-DM" Onboarding Funnels & FOMO Conditioning
 * **The Funnel Architecture:** OmniPhi bypasses transparent landing pages by utilizing automated social media keyword triggers. When a user interacts with a promotional post from contracted partner networks (e.g., `@getintoai`), internal background automation scripts instantly blast an unrequested onboarding link straight to the consumer's private Direct Messages.
@@ -86,6 +86,14 @@ The complete, unaltered text of the consumer review that was flagged and removed
 * **Narrative Contradiction:** This pivot contradicts mid-2026 marketing that promised to "democratize quantitative trading" for retail traders.
 * **Beta User Utility (Retail Guinea Pigs):** Retail beta testers acted as uncompensated diagnostic tiers, absorbing execution and hallucination risks to stabilize the model for institutional monetization.
 * **Persistent Retail Risk Profiles:** The retail application layer (`omniphi.ai`) remains unregulated by the SEC, CFTC, or FINRA, placing full financial execution liability on user brokerage API keys.
+- **Milestone-Contingent SAFE Note (Not Unconditional Equity):** While OmniPhi's October 27, 2026 North American wire blitz framed the Beeks Group deal as having "secured a strategic investment," Beeks Financial Cloud Group plc's FY2026 Annual Report discloses that the agreement is a Simple Agreement for Future Equity (SAFE) contingent on OmniPhi hitting specified performance milestones—with no disclosed valuation, cash tranche, or equity conversion yet completed.
+- **Social Media Wipe & Rescheduled January 2027 Beta:** Between November and December 2026, `@omniphi.ai` deleted its summer 2026 launch posts (which had claimed the platform launched in July 2026) and replaced them with fresh posts pushing public beta access out to **January 16, 2027**, while waitlist claims escalated from "6,000+" to "7,000" without independently audited user metrics.
+
+### 7. Domain Hygiene, Open-Source Misattribution & OAuth Scope Risks
+- **Hijacked/Misconfigured Subdomain (`pouyafarmand.omniphi.ai`):** Live web indexes confirm that `pouyafarmand.omniphi.ai` resolves to unrelated Portuguese-language pages for a Brazilian community association (*AMPP Parque Palmeirais*), indicating an unpatched DNS/subdomain takeover vulnerability on a root domain requesting live brokerage API keys.
+- **Open-Source Repo Misattribution (`TauricResearch/TradingAgents`):** July 2026 promotional videos and copy-paste creator campaigns pitched OmniPhi as a proprietary "PhD-led" breakthrough while demonstrating and linking to `TauricResearch/TradingAgents`, a free Apache-2.0 open-source multi-agent framework on GitHub.
+- **Broad OAuth Data-Harvesting Scope:** OmniPhi's October 28, 2026 Privacy Policy discloses that platform connectors request read/write access across Gmail, Google Drive/Docs/Sheets, Microsoft Outlook/OneDrive/SharePoint/Teams, Slack, Zoom, GitHub, HubSpot, Notion, and social messaging apps alongside brokerage APIs—creating severe data-concentration risk.
+- **Inconsistent Pricing & Hardware Specs:** The `/beta` page advertises `"0.125 dedicated CPU per vCPU"` (a contradictory shared-compute specification) under a `"Coming soon"` pricing table, conflicting with FAQ claims of `"Plans start at $39 a month"` and affiliate posts quoting `$24.95/month`.
 
 ---
 
